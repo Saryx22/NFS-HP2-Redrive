@@ -89,6 +89,10 @@ Lengths are measured from start line to finish line. The original menu shows hig
 ## Patch format
 `HP2PATCH1` header, length + SHA1 of the original, length + SHA1 of the result, then gzip-compressed blocks (`int64` position, `int32` length, data), terminated by `-1`. `apply-patch.ps1` is the complete reader (plain PowerShell 5.1, no extra tools).
 
+## More projects by Saryx22
+
+[Ocarina Retimed](https://github.com/Saryx22/Ocarina-Retimed) · [SMW Rerun](https://github.com/Saryx22/SMW-Rerun) · [All projects](https://github.com/Saryx22#readme)
+
 ## 🏎️ Running low on fuel
 
 Longer roads, sharper textures and countless hours in the garage. If you enjoyed the ride, feel free to help keep the engine running.
