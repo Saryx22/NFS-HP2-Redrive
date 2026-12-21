@@ -40,7 +40,7 @@ For a finished ISO instead (e.g. for a fresh install):
    ```
    For the US disc add `-Patch HP2-Redrive-US.hp2patch` and name the target `HP2-Redrive-US.iso`.
    The script checks the original before patching and the result afterwards. The original is only read, never changed.
-3. Install the new ISO with speed.exe as usual. Result: 3,521,869,824 bytes, MD5 `4A948734446656FC80D95E5579D8E322` (US: `9251B64C9AB2EDC3CF97898EECE3996A`).
+3. Install the new ISO with speed.exe as usual. Result: 3,541,624,832 bytes, MD5 `CD1D4B0317CAF562AFDBF2F9D1A4C465` (US: `15BFBA4B2C8687E4706A198CDECE34C8`).
 
 ## What I changed
 
@@ -76,6 +76,8 @@ Lengths are measured from start line to finish line. The original menu shows hig
 - **HUD map:** start/finish bars half as long. They were wider than the road.
 
 ### 4. Fixes
+
+- **Scenic Drive I:** Fixed the flickering tree line by the sawmill.
 - **Flickering trees** (a glitch of the original game): in Tropical and Autumn some trees and tree walls stood inside each other in exactly the same plane and flickered while driving. They are moved apart (1.2 m at most); three doubled trees in Autumn Crossing now sit at one height.
 - **Sky:** seams in the dome closed.
 - **Mountain backdrop:** the light stripe at the seam of the Mediterranean mountains removed.
