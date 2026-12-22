@@ -1,4 +1,4 @@
-# NFS HP2 Redrive
+# NFS HP2 Redrive v1.1
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
 A mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **speed.exe (hp2recomp)**.
@@ -15,7 +15,7 @@ A mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **sp
 ## Install (recommended)
 You need speed.exe with the game installed from the **European disc** (SLES-50731) or the **US disc** (SLUS-20362). The game files on both discs are identical, so one installer fits both.
 
-1. Download **`HP2-Redrive-v1.0.zip`** from the **Releases** page.
+1. Download **`HP2-Redrive-v1.1.zip`** from the **Releases** page.
 2. Unzip it **into your game folder** – the folder with `speed.exe` and `data`. Keep your backup folder when updating.
 3. Double-click **`HP2 Redrive - Install.bat`**.
 4. Start speed.exe. Done.
