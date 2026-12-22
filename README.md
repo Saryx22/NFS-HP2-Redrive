@@ -25,6 +25,8 @@ To remove the mod, double-click **`HP2 Redrive - Uninstall.bat`**. Full guide: `
 
 After reinstalling or repairing the game with speed.exe, run the installer again.
 
+For the startup update, run the current ZIP installer on your existing Redrive installation. Keep your backup folder.
+
 ## Alternative: patched disc image
 For a finished ISO instead (e.g. for a fresh install):
 1. You need the original disc image, European or US (both 3,121,184,768 bytes):
@@ -34,13 +36,13 @@ For a finished ISO instead (e.g. for a fresh install):
    | Europe (SLES-50731) | `HP2-Redrive-EU.hp2patch` | `B22226A880D981339A59B3FEE595A086` | `232176BD646196156D0621C99E0D29A5F0CD32EC` |
    | US (SLUS-20362) | `HP2-Redrive-US.hp2patch` | `46D29850B0BE374D7CD28A7CE71B6F73` | `6A9335758F8FAA1BD9E910EB4DB40B5AA279E968` |
 
-2. Download the patch file for your disc (262 MB) and `apply-patch.ps1` from the **Releases** page into one folder and run in PowerShell:
+2. Use the latest `apply-patch.ps1` for the startup change. Download the patch file for your disc (262 MB) and `apply-patch.ps1` from the **Releases** page into one folder and run in PowerShell:
    ```powershell
    powershell -ExecutionPolicy Bypass -File apply-patch.ps1 -Source "<original.iso>" -Target "HP2-Redrive-EU.iso"
    ```
    For the US disc add `-Patch HP2-Redrive-US.hp2patch` and name the target `HP2-Redrive-US.iso`.
    The script checks the original before patching and the result afterwards. The original is only read, never changed.
-3. Install the new ISO with speed.exe as usual. Result: 3,541,624,832 bytes, MD5 `CD1D4B0317CAF562AFDBF2F9D1A4C465` (US: `15BFBA4B2C8687E4706A198CDECE34C8`).
+3. Install the new ISO with speed.exe as usual. Result: 3,541,624,832 bytes, MD5 `CAE221B9F5BC67A2B22BB65AF564EDB9` (US: `4CB43D058F2964D5EC8DF1CD388CD403`).
 
 ## What I changed
 
@@ -77,6 +79,8 @@ Lengths are measured from start line to finish line. The original menu shows hig
 
 ### 4. Fixes
 
+- Startup skips the EA logo. The Black Box logo and the original Need for Speed intro stay intact.
+
 - **Scenic Drive I:** Fixed the flickering tree line by the sawmill.
 - **Flickering trees** (a glitch of the original game): in Tropical and Autumn some trees and tree walls stood inside each other in exactly the same plane and flickered while driving. They are moved apart (1.2 m at most); three doubled trees in Autumn Crossing now sit at one height.
 - **Sky:** seams in the dome closed.
@@ -89,7 +93,7 @@ Lengths are measured from start line to finish line. The original menu shows hig
 - **Changed archive entries:** `TRACKB*`, `TEX*TRACK` / `TEX*LOCATION`, `GLOBALB` (track table, lengths, map window), `FRONTB` (menu maps, target times), `INGAMEB` (start-line texture).
 
 ## Patch format
-`HP2PATCH1` header, length + SHA1 of the original, length + SHA1 of the result, then gzip-compressed blocks (`int64` position, `int32` length, data), terminated by `-1`. `apply-patch.ps1` is the complete reader (plain PowerShell 5.1, no extra tools).
+`HP2PATCH1` header, length + SHA1 of the original, length + SHA1 of the result, then gzip-compressed blocks (`int64` position, `int32` length, data), terminated by `-1`. `apply-patch.ps1` verifies the base result, builds a short transition locally from your NFS intro, then verifies the final ISO. It is the complete reader (plain PowerShell 5.1, no extra tools).
 
 ## More projects by Saryx22
 
