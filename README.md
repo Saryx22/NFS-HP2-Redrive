@@ -1,23 +1,23 @@
 # NFS HP2 Redrive
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
-A data-only mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **speed.exe (hp2recomp)**.
+A mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **speed.exe (hp2recomp)**.
 
 > **Works only with speed.exe.** Not for a real PS2 or PCSX2: the extended tracks need more memory than the original console has.
 >
-> Tested with speed.exe 0.17 (SHA1 `99F1044F203A0ECF453EF93386FFEC628FACA5A0`).
+> Base patch tested with speed.exe 0.17 (SHA1 `99F1044F203A0ECF453EF93386FFEC628FACA5A0`).
 
 ## What it is
 - The original game with four longer sprint tracks and sharper textures.
 - No texture pack folder needed: everything is inside the game data and fits the game's 32 MB of memory. That is why only the most important textures are changed.
-- Changes game data only, not the program.
+- Optional HDR highlights on Windows. The game executable stays untouched.
 
 ## Install (recommended)
 You need speed.exe with the game installed from the **European disc** (SLES-50731) or the **US disc** (SLUS-20362). The game files on both discs are identical, so one installer fits both.
 
-1. Download **`HP2-Redrive-v1.0.zip`** (79 MB) from the **Releases** page.
-2. Unzip it **into your game folder** – the folder with `speed.exe` and `data`. Nothing is overwritten.
-3. Double-click **`HP2 Redrive - Install.bat`**. If Windows asks, choose *Run* (or *More info → Run anyway*).
+1. Download **`HP2-Redrive-v1.0.zip`** from the **Releases** page.
+2. Unzip it **into your game folder** – the folder with `speed.exe` and `data`. Keep your backup folder when updating.
+3. Double-click **`HP2 Redrive - Install.bat`**.
 4. Start speed.exe. Done.
 
 The installer first checks that every file it changes is the untouched original from the disc; if not, it changes nothing and says which file differs. It backs up the originals to `HP2-Redrive-backup`, writes the new files and checks each one. Settings and save games are not touched.
@@ -26,6 +26,13 @@ To remove the mod, double-click **`HP2 Redrive - Uninstall.bat`**. Full guide: `
 After reinstalling or repairing the game with speed.exe, run the installer again.
 
 For the startup update, run the current ZIP installer on your existing Redrive installation. Keep your backup folder.
+
+### Optional HDR highlights
+For **speed.exe 0.18**, Windows HDR and Vulkan on your primary display. From the ZIP, put `Redrive-HDR` and `HP2 Redrive - HDR.cmd` next to `speed.exe`. This also works with an existing Redrive or patched ISO installation. No need to reinstall the tracks.
+
+Start **HP2 Redrive - HDR.cmd**. Press **Home** to set your display peak in nits (default 1,000). **F8** compares the filter with the game's own HDR. Restart after changing Windows SDR brightness. The filter expands highlights above SDR white, including bright surfaces. It cannot recover clipped detail.
+
+Start `speed.exe` normally to skip the filter. To remove HDR, delete just the CMD and the Redrive-HDR folder. [ReShade 6.9.1](https://reshade.me/) is included in the ZIP under its [BSD license](Redrive-HDR/ReShade-LICENSE.txt).
 
 ## Alternative: patched disc image
 For a finished ISO instead (e.g. for a fresh install):
