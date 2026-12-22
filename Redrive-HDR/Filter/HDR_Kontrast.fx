@@ -7,9 +7,11 @@ void FullScreen(uint id : SV_VertexID, out float4 pos : SV_Position, out float2 
 }
 #include "Display.fxh"
 #if BUFFER_COLOR_SPACE == 2 && BUFFER_COLOR_BIT_DEPTH == 16
-uniform float Peak < ui_type = "slider"; ui_label = "Display peak (nits)"; ui_min = 400.0; ui_max = 4000.0; ui_step = 10.0; > = 1000.0;
+uniform bool ManualPeak < ui_label = "Override automatic display peak"; > = false;
+uniform float PeakNits < ui_type = "slider"; ui_label = "Manual peak (nits)"; ui_min = 100.0; ui_max = 10000.0; ui_step = 10.0; > = 1000.0;
 float4 ExpandLight(float4 pos : SV_Position, float2 uv : TEXCOORD) : SV_Target
 {
+    float Peak = ManualPeak ? PeakNits : HP2_PEAK;
     float4 c = tex2D(ScreenTex, uv);
     float y = dot(c.rgb, float3(0.212639, 0.715169, 0.072192)) * 80.0;
     if (y <= HP2_WHITE || Peak <= HP2_WHITE) return c;

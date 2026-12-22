@@ -30,7 +30,7 @@ For the startup update, run the current ZIP installer on your existing Redrive i
 ### Optional HDR highlights
 For **speed.exe 0.18**, Windows HDR and Vulkan on your primary display. From the ZIP, put `Redrive-HDR` and `HP2 Redrive - HDR.cmd` next to `speed.exe`. This also works with an existing Redrive or patched ISO installation. No need to reinstall the tracks.
 
-Start **HP2 Redrive - HDR.cmd**. Press **Home** to set your display peak in nits (default 1,000). **F8** compares the filter with the game's own HDR. Restart after changing Windows SDR brightness. The filter expands highlights above SDR white, including bright surfaces. It cannot recover clipped detail.
+Start **HP2 Redrive - HDR.cmd**. The launcher reads Windows SDR white and the primary display’s reported peak at startup. Missing or invalid peak data defaults to 1,000 nits. For manual calibration press **Home**, enable **Override automatic display peak** and adjust **Manual peak**. **F8** compares the filter with the game's own HDR. Restart after changing Windows SDR brightness. The filter expands highlights above SDR white, including bright surfaces. It cannot recover clipped detail.
 
 Start `speed.exe` normally to skip the filter. To remove HDR, delete just the CMD and the Redrive-HDR folder. [ReShade 6.9.1](https://reshade.me/) is included in the ZIP under its [BSD license](Redrive-HDR/ReShade-LICENSE.txt).
 

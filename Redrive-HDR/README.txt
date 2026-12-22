@@ -1,17 +1,20 @@
 ﻿HP2 Redrive HDR | speed.exe 0.18 | Windows + Vulkan | scRGB
 EN
 Enable Windows HDR on your primary display. Run HP2 Redrive - HDR.cmd.
-Home opens ReShade. Set Display peak to the peak brightness of your display
-(default 1000 nits). F8 toggles the filter while game HDR stays active.
-Windows SDR white (80 to 480 nits) is read on startup. Restart after changes.
+The launcher reads Windows SDR white and the primary display peak on startup.
+If DXGI reports no usable peak (100-10000 nits), the target is 1000 nits.
+Home > Override automatic display peak > Manual peak (nits) for manual adjustment.
+Uncheck to return to automatic mode. F8 toggles the filter. Restart after display changes.
 Use the normal speed.exe to skip the filter. Remove the CMD and Redrive-HDR
 to uninstall this option. Do not combine with another ReShade installation.
 
 DE
 Windows-HDR am Hauptbildschirm einschalten und Vulkan im Spiel verwenden.
-HP2 Redrive - HDR.cmd starten. Mit Pos1 unter Display peak die Spitzenhelligkeit
-des Bildschirms einstellen (Vorgabe 1000 Nits). F8 schaltet den Filter um.
-Nach einer Änderung der SDR-Helligkeit unter Windows das Spiel neu starten.
+HP2 Redrive - HDR.cmd starten. Der Starter liest SDR-Weiß und Spitzenhelligkeit
+des Hauptbildschirms aus. Fehlt ein gültiger Spitzenwert, gelten 1000 Nits.
+Manuell über Pos1 > Override automatic display peak > Manual peak (nits).
+Für Automatik den Haken entfernen. F8 schaltet den Filter um.
+Nach Änderungen der Anzeigeeinstellungen das Spiel neu starten.
 Normalstart ohne Filter mit speed.exe. Zum Entfernen nur die CMD-Datei
 und Redrive-HDR löschen. Nicht mit einem zweiten ReShade kombinieren.
 
