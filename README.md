@@ -5,9 +5,9 @@ A data-only mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompil
 
 > **Works only with speed.exe.** Not for a real PS2 or PCSX2: the extended tracks need more memory than the original console has.
 >
-> Checked with the [official Windows port 0.20](https://github.com/ZloiKILLER/nfshp2-port-win/releases/tag/0.20). Its importer read all 30 tracks in both directions. The original-data checks reported 132 differences in 2,140,560 checks. This covers data import only. A distant dark patch may appear on the dirt shoulder of Scenic Drive I.
+> Checked with the [official Windows port 0.20](https://github.com/ZloiKILLER/nfshp2-port-win/releases/tag/0.20). Its importer read all 30 tracks in both directions. At 200% draw distance the visibility test found all 219 road and terrain models on both Rocky variants in both directions. Automated checks do not cover a full race. A distant dark patch may appear on the dirt shoulder of Scenic Drive I.
 >
-> **Already using Redrive 1.0?** Keep your installation. Version 1.1 updates the compatibility notes. The 87 patched files are unchanged.
+> **Already using Redrive 1.0 or 1.1?** Close the game and use the [small Rocky updater and instructions](https://github.com/Saryx22/NFS-HP2-Redrive/releases/tag/v1.2). Keep your existing uninstall backup.
 
 ## What it is
 - The original game with four longer sprint tracks and sharper textures.
@@ -22,7 +22,7 @@ For a ZIP installation, copy the original `EALOGO_*.AVI` files from `HP2-Redrive
 ## Install (recommended)
 You need speed.exe with the game installed from the **European disc** (SLES-50731) or the **US disc** (SLUS-20362). The game files on both discs are identical, so one installer fits both.
 
-1. Download **`HP2-Redrive-v1.1.zip`** (79 MB) from the **Releases** page.
+1. Download **`HP2-Redrive-v1.2.zip`** (79 MB) from the **Releases** page.
 2. Unzip it **into your game folder** – the folder with `speed.exe` and `data`. Nothing is overwritten.
 3. Double-click **`HP2 Redrive - Install.bat`**. If Windows asks, choose *Run* (or *More info → Run anyway*).
 4. Start speed.exe. Done.
@@ -41,13 +41,13 @@ For a finished ISO instead (e.g. for a fresh install):
    | Europe (SLES-50731) | `HP2-Redrive-EU.hp2patch` | `B22226A880D981339A59B3FEE595A086` | `232176BD646196156D0621C99E0D29A5F0CD32EC` |
    | US (SLUS-20362) | `HP2-Redrive-US.hp2patch` | `46D29850B0BE374D7CD28A7CE71B6F73` | `6A9335758F8FAA1BD9E910EB4DB40B5AA279E968` |
 
-2. Download the patch file for your disc (262 MB) and `apply-patch.ps1` from the **Releases** page into one folder and run in PowerShell:
+2. Download the patch file for your disc (274 MB) and `apply-patch.ps1` from the **Releases** page into one folder and run in PowerShell:
    ```powershell
    powershell -ExecutionPolicy Bypass -File apply-patch.ps1 -Source "<original.iso>" -Target "HP2-Redrive-EU.iso"
    ```
    For the US disc add `-Patch HP2-Redrive-US.hp2patch` and name the target `HP2-Redrive-US.iso`.
    The script checks the original before patching and the result afterwards. The original is only read, never changed.
-3. Install the new ISO with speed.exe as usual. Result: 3,541,624,832 bytes, MD5 `CD1D4B0317CAF562AFDBF2F9D1A4C465` (US: `15BFBA4B2C8687E4706A198CDECE34C8`).
+3. Install the new ISO with speed.exe as usual. Result: 3,541,624,832 bytes, MD5 `F496C50707FB6177513DCBD8EC6983EB` (US: `E079857978F4335F81EC9000D4FB2418`).
 
 ## What I changed
 
@@ -91,7 +91,7 @@ Lengths are measured from start line to finish line. The original menu shows hig
 
 ## Notes for the speed.exe author
 - **Memory:** the extended tracks need more than the original 32 MB budget leaves; it works because speed.exe keeps frame buffers outside the PS2 RAM. At least 0.3 MB stays free on every track (tightest: Rocky II and Autumn). On a real PS2 or in PCSX2 Rocky is about 0.6 MB short.
-- **Rocky I/II:** I renumbered all world sections to 100+, because at `draw_distance >= 200` speed.exe appends sections 0–89. If that logic changes, Rocky is the track to check.
+- **Rocky I/II:** I renumbered all world sections to 100+, because at `draw_distance >= 200` speed.exe appends sections 0–89. Version 1.2 disambiguates 51 truncated model labels per Rocky file to prevent the renderer from hiding separate road, tunnel, terrain and trestle pieces as duplicates.
 - **Game quirks that need a program change:** a "II" track shows the length of the "I" track in the menu; both directions share one HUD map bar angle; Challenge "II" loads the forward data file of the day weather.
 - **Changed archive entries:** `TRACKB*`, `TEX*TRACK` / `TEX*LOCATION`, `GLOBALB` (track table, lengths, map window), `FRONTB` (menu maps, target times), `INGAMEB` (start-line texture).
 
