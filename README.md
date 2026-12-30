@@ -5,7 +5,9 @@ A data-only mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompil
 
 > **Works only with speed.exe.** Not for a real PS2 or PCSX2: the extended tracks need more memory than the original console has.
 >
-> Tested with speed.exe 0.17 (SHA1 `99F1044F203A0ECF453EF93386FFEC628FACA5A0`).
+> Checked with the [official Windows port 0.20](https://github.com/ZloiKILLER/nfshp2-port-win/releases/tag/0.20). Its importer read all 30 tracks in both directions. The original-data checks reported 132 differences in 2,140,560 checks. This covers data import only. A distant dark patch may appear on the dirt shoulder of Scenic Drive I.
+>
+> **Already using Redrive 1.0?** Keep your installation. Version 1.1 updates the compatibility notes. The 87 patched files are unchanged.
 
 ## What it is
 - The original game with four longer sprint tracks and sharper textures.
@@ -20,7 +22,7 @@ For a ZIP installation, copy the original `EALOGO_*.AVI` files from `HP2-Redrive
 ## Install (recommended)
 You need speed.exe with the game installed from the **European disc** (SLES-50731) or the **US disc** (SLUS-20362). The game files on both discs are identical, so one installer fits both.
 
-1. Download **`HP2-Redrive-v1.0.zip`** (79 MB) from the **Releases** page.
+1. Download **`HP2-Redrive-v1.1.zip`** (79 MB) from the **Releases** page.
 2. Unzip it **into your game folder** – the folder with `speed.exe` and `data`. Nothing is overwritten.
 3. Double-click **`HP2 Redrive - Install.bat`**. If Windows asks, choose *Run* (or *More info → Run anyway*).
 4. Start speed.exe. Done.
