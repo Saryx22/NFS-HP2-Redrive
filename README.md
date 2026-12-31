@@ -1,4 +1,7 @@
 # NFS HP2 Redrive
+
+> [Full project permission for ZloiKILLER](PERMISSION.md) · No further approval from Saryx22 is needed.
+
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
 A data-only mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **speed.exe (hp2recomp)**.
