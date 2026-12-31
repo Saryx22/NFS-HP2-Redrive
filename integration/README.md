@@ -1,5 +1,8 @@
 # Redrive integration for ZloiKILLER | HP2 Windows port 0.21 proposal
 
+> [Full project permission for ZloiKILLER](https://github.com/Saryx22/NFS-HP2-Redrive/blob/main/PERMISSION.md) · No further approval from Saryx22 is needed.
+
+
 Tested locally with [Redrive 1.2](https://github.com/Saryx22/NFS-HP2-Redrive/releases/tag/v1.2) on the US disc and [port 0.20](https://github.com/ZloiKILLER/nfshp2-port-win/tree/04140aa8237027682537793e7736eed42e347586). The author confirmed the reported visual issues were resolved in the local test build. Please verify against 0.21 before release.
 
 For an optional Redrive mode, start with the extended tracks and texture changes in the 1.2 release. Keep its distinct Rocky model names to prevent missing road surfaces. Apply **both** changes below. The texture patch alone cannot remove the floating dune. This directory contains no HDR changes, game assets, port source or binaries.

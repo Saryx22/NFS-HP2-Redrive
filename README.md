@@ -1,5 +1,8 @@
 # NFS HP2 Redrive
 
+> [Full project permission for ZloiKILLER](https://github.com/Saryx22/NFS-HP2-Redrive/blob/main/PERMISSION.md) · No further approval from Saryx22 is needed.
+
+
 > **For ZloiKILLER · Proposed 0.21 integration** — [Redrive 1.2 texture corrections, Rocky visibility rule and test results](integration/README.md). Tested on 0.20 US. The released player instructions follow below.
 
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
