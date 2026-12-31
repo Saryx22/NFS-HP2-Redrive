@@ -1,5 +1,8 @@
 # Redrive · Upscaled texture stress test
 
+> [Full project permission for ZloiKILLER](https://github.com/Saryx22/NFS-HP2-Redrive/blob/main/PERMISSION.md) · No further approval from Saryx22 is needed.
+
+
 **Developer test for the PC port.** This branch builds separate game data from an installed copy of Redrive v1.0. It keeps the original installation intact.
 
 [Download test builder](https://github.com/Saryx22/NFS-HP2-Redrive/archive/refs/heads/upscaled-textures.zip) · [Build and test instructions](TESTING.md) · [Stable Redrive v1.0](https://github.com/Saryx22/NFS-HP2-Redrive/releases/tag/v1.0)
