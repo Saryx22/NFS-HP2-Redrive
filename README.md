@@ -1,4 +1,7 @@
 # NFS HP2 Redrive
+
+> **For ZloiKILLER · Proposed 0.21 integration** — [Redrive 1.2 texture corrections, Rocky visibility rule and test results](integration/README.md). Tested on 0.20 US. The released player instructions follow below.
+
 **Need for Speed: Hot Pursuit 2 (EU and US) – longer tracks, sharper picture**
 
 A data-only mod by **[Saryx22](https://github.com/Saryx22)** for the PC recompilation **speed.exe (hp2recomp)**.
