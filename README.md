@@ -101,9 +101,3 @@ Lengths are measured from start line to finish line. The original menu shows hig
 ## More projects by Saryx22
 
 [Ocarina Retimed](https://github.com/Saryx22/Ocarina-Retimed) · [SMW Rerun](https://github.com/Saryx22/SMW-Rerun) · [All projects](https://github.com/Saryx22#readme)
-
-## 🏎️ Running low on fuel
-
-Longer roads, sharper textures and countless hours in the garage. If you enjoyed the ride, feel free to help keep the engine running.
-
-[☕ Refuel the developer](https://ko-fi.com/saryx22)
